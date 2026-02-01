@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Manya 💘</title>
+<style>
+body {
+background: linear-gradient(to right, #ff9a9e, #fad0c4);
+font-family: 'Arial', sans-serif;
+text-align: center;
+margin-top: 120px;
+}
+
+h1 {
+color: #d10000;
+font-size: 40px;
+}
+
+p {
+font-size: 24px;
+color: #333;
+}
+
+button {
+padding: 15px 30px;
+font-size: 20px;
+border: none;
+border-radius: 12px;
+cursor: pointer;
+margin: 20px;
+}
+
+#yes {
+background-color: #ff3366;
+color: white;
+}
+
+#no {
+background-color: #555;
+color: white;
+position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Manya 💖</h1>
+<p>Will you be my Valentine, cutie? 💘</p>
+
+<button id="yes" onclick="yesClick()">Yes 💞</button>
+<button id="no" onmouseover="moveNo()">No 😜</button>
+
+<script>
+function yesClick() {
+alert("YAY!!! 💕 I knew you'd say YES 😍💖");
+}
+
+function moveNo() {
+const x = Math.random() * (window.innerWidth - 100);
+const y = Math.random() * (window.innerHeight - 100);
+document.getElementById("no").style.left = x + "px";
+document.getElementById("no").style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
